@@ -9,5 +9,8 @@
 	},
 	"devDependencies": {
 		"wrangler": "^4.52.1"
+	},
+	"dependencies": {
+		"@supabase/supabase-js": "^2.86.0"
 	}
 }
