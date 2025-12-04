@@ -1,0 +1,26 @@
+{
+  "name": "delicate-tree-efbd",
+  "main": "src/worker.js",
+  "workers_dev": true,
+  "preview_urls": false,
+  "compatibility_date": "2025-12-04",
+  "observability": {
+    "enabled": true,
+    "head_sampling_rate": 1,
+    "logs": {
+      "enabled": true,
+      "head_sampling_rate": 1,
+      "persist": true,
+      "invocation_logs": true
+    },
+    "traces": {
+      "enabled": false,
+      "persist": true,
+      "head_sampling_rate": 1
+    }
+  },
+  "vars": {
+    "SUPABASE_ANON_KEY": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InNoc2FyenpkaGhleWdqc3FyenJ1Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3NjQ4MjU2ODksImV4cCI6MjA4MDQwMTY4OX0.nR8MX3MGrgLI11hwENhzKcG-h2PgutMFrgrwsB8dPmA",
+    "SUPABASE_URL": "https://shsarzzdhheygjsqrzru.supabase.co"
+  }
+}
